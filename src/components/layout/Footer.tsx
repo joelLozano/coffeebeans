@@ -16,41 +16,37 @@ const Footer: React.FC = () => {
       <div className="footer__main">
         <div className="container">
           <div className="footer__content">
-            {/* Company Info */}
             <div className="footer__section">
               <div className="footer__logo">
                 <div className="logo">
                   <div className="logo__icon">☕</div>
-                  <span className="logo__text">Coffee Beans</span>
+                  <span className="logo__text">Joel Lozano</span>
                 </div>
               </div>
               <p className="footer__description">
-                Desarrollamos soluciones digitales a medida: aplicaciones web y
-                móviles, software personalizado, plugins de WordPress y agentes
-                de IA que impulsan el crecimiento de tu negocio.
+                Soy desarrollador y comparto aquí los proyectos, habilidades y
+                aprendizajes que forman parte de mi camino profesional.
               </p>
               <div className="footer__social">
-                <a href="#" className="social-link" aria-label="Facebook">
-                  <span className="social-icon">📘</span>
+                <a
+                  href="mailto:joel.lozano@coffeebeans.com.mx"
+                  className="social-link"
+                  aria-label="Escribirme por email"
+                >
+                  <span className="social-icon">✉️</span>
                 </a>
-                <a href="#" className="social-link" aria-label="Instagram">
-                  <span className="social-icon">📸</span>
-                </a>
-                <a href="#" className="social-link" aria-label="Twitter">
-                  <span className="social-icon">🐦</span>
-                </a>
-                <a href="#" className="social-link" aria-label="LinkedIn">
-                  <span className="social-icon">💼</span>
-                </a>
-                <a href="#" className="social-link" aria-label="YouTube">
-                  <span className="social-icon">📺</span>
+                <a
+                  href="#habilidades"
+                  className="social-link"
+                  aria-label="Ver mis habilidades"
+                >
+                  <span className="social-icon">💻</span>
                 </a>
               </div>
             </div>
 
-            {/* Quick Links */}
             <div className="footer__section">
-              <h3 className="footer__title">Enlaces Rápidos</h3>
+              <h3 className="footer__title">Explorar</h3>
               <ul className="footer__links">
                 <li>
                   <button
@@ -62,112 +58,63 @@ const Footer: React.FC = () => {
                 </li>
                 <li>
                   <button
-                    onClick={() => scrollToSection("servicios")}
+                    onClick={() => scrollToSection("habilidades")}
                     className="footer__link"
                   >
-                    Servicios
+                    Habilidades
                   </button>
                 </li>
-                {/* Secciones desactivadas temporalmente. Descomentar para reactivarlas.
-                <li>
-                  <button
-                    onClick={() => scrollToSection("proyectos")}
-                    className="footer__link"
-                  >
-                    Proyectos
-                  </button>
-                </li>
-                <li>
-                  <button
-                    onClick={() => scrollToSection("resenas")}
-                    className="footer__link"
-                  >
-                    Reseñas
-                  </button>
-                </li>
-                */}
-                {/* Secciones desactivadas en la página. Descomentar al reactivarlas. */}
-                {/* <li>
-                  <button
-                    onClick={() => scrollToSection("blog")}
-                    className="footer__link"
-                  >
-                    Blog
-                  </button>
-                </li>
-                <li>
-                  <button
-                    onClick={() => scrollToSection("tutoriales")}
-                    className="footer__link"
-                  >
-                    Tutoriales
-                  </button>
-                </li> */}
+                {/* Mis proyectos ocultos temporalmente. */}
+                {/* Mis notas técnicas ocultas temporalmente. */}
               </ul>
             </div>
 
-            {/* Services */}
             <div className="footer__section">
-              <h3 className="footer__title">Servicios</h3>
+              <h3 className="footer__title">En lo que trabajo</h3>
               <ul className="footer__links">
                 <li>
                   <button
-                    onClick={() => scrollToSection("servicios")}
+                    onClick={() => scrollToSection("habilidades")}
                     className="footer__link"
                   >
-                    Desarrollo Web
+                    Interfaces web
                   </button>
                 </li>
                 <li>
                   <button
-                    onClick={() => scrollToSection("servicios")}
+                    onClick={() => scrollToSection("habilidades")}
                     className="footer__link"
                   >
-                    Apps Móviles
+                    TypeScript y React
                   </button>
                 </li>
                 <li>
                   <button
-                    onClick={() => scrollToSection("servicios")}
+                    onClick={() => scrollToSection("habilidades")}
                     className="footer__link"
                   >
-                    Software Personalizado
+                    APIs y backend
                   </button>
                 </li>
                 <li>
                   <button
-                    onClick={() => scrollToSection("servicios")}
+                    onClick={() => scrollToSection("habilidades")}
                     className="footer__link"
                   >
-                    Plugins de WordPress
-                  </button>
-                </li>
-                <li>
-                  <button
-                    onClick={() => scrollToSection("servicios")}
-                    className="footer__link"
-                  >
-                    Agentes de IA & Automatizaciones
+                    Automatización e IA
                   </button>
                 </li>
               </ul>
             </div>
 
-            {/* Contact Info */}
             <div className="footer__section">
-              <h3 className="footer__title">Contacto</h3>
+              <h3 className="footer__title">Hablemos</h3>
               <div className="footer__contact">
                 <div className="contact-item">
                   <span className="contact-icon">📍</span>
                   <div className="contact-text">
-                    <p>Trabajamos de forma remota</p>
-                    <p>para clientes en todo el mundo</p>
-                  </div>
-                </div>
-                <div className="contact-item">
-                  <span className="contact-icon">📞</span>
-                  <div className="contact-text">
-                    <p>+52 55 2749 8383</p>
+                    <p>Trabajo de forma remota</p>
+                    <p>desde México</p>
                   </div>
                 </div>
                 <div className="contact-item">
@@ -179,8 +126,8 @@ const Footer: React.FC = () => {
                 <div className="contact-item">
                   <span className="contact-icon">🕒</span>
                   <div className="contact-text">
-                    <p>Lun - Vie: 9:00 - 18:00</p>
-                    <p>Respuesta en menos de 24 h</p>
+                    <p>Disponible para conversar</p>
+                    <p>sobre nuevas oportunidades</p>
                   </div>
                 </div>
               </div>
@@ -189,51 +136,36 @@ const Footer: React.FC = () => {
         </div>
       </div>
 
-      {/* Bottom Bar */}
       <div className="footer__bottom">
         <div className="container">
           <div className="footer__bottom-content">
             <div className="footer__copyright">
-              <p>
-                &copy; {currentYear} Coffee Beans. Todos los derechos
-                reservados.
-              </p>
+              <p>&copy; {currentYear} Joel Lozano. Hecho con React.</p>
             </div>
 
             <div className="footer__legal">
-              <a href="#" className="legal-link">
-                Política de Privacidad
-              </a>
-              <span className="divider">|</span>
-              <a href="#" className="legal-link">
-                Términos de Servicio
-              </a>
-              <span className="divider">|</span>
-              <a href="#" className="legal-link">
-                Cookies
-              </a>
+              <span className="legal-link">Portafolio personal</span>
             </div>
 
             <div className="footer__badges">
               <div className="badge">
-                <span className="badge-text">⚡ Desarrollo Ágil</span>
+                <span className="badge-text">⚡ Aprendizaje continuo</span>
               </div>
               <div className="badge">
-                <span className="badge-text">🚀 Tecnología Moderna</span>
+                <span className="badge-text">🚀 Tecnología con propósito</span>
               </div>
               <div className="badge">
-                <span className="badge-text">🛠️ Soporte Continuo</span>
+                <span className="badge-text">🛠️ Código mantenible</span>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      {/* Back to Top Button */}
       <button
         className="back-to-top"
         onClick={() => scrollToSection("home")}
-        aria-label="Volver arriba"
+        aria-label="Volver al inicio"
       >
         ↑
       </button>

@@ -23,33 +23,32 @@ const Hero: React.FC = () => {
         <div className="hero__content">
           <div className="hero__text">
             <h1 className="hero__title fade-in-up">
-              Desarrollamos
+              Soy Joel Lozano,
               <span className="hero__title--highlight">
-                {" "}
-                Soluciones Digitales
+                {" "}desarrollador de productos digitales
               </span>
              
             </h1>
 
             <p className="hero__description fade-in-up">
-              Creamos aplicaciones web, móviles y software personalizado que
-              impulsan tu negocio. Desde sitios web modernos hasta apps
-              innovadoras que conectan con tus usuarios de manera excepcional.
+              Diseño y desarrollo interfaces web, aplicaciones y herramientas
+              digitales. Me gusta convertir ideas en productos claros,
+              funcionales y fáciles de mantener.
             </p>
 
             <div className="hero__stats fade-in-up">
               <div className="stat">
-                <div className="stat__number">5+</div>
-                <div className="stat__label">Años de Experiencia</div>
+                <div className="stat__number">∞</div>
+              <div className="stat__label">Aprendizaje continuo</div>
               </div>
             </div>
 
             <div className="hero__actions fade-in-up">
               <button
-                onClick={() => scrollToSection("servicios")}
+                onClick={() => scrollToSection("habilidades")}
                 className="btn btn-primary hero__btn"
               >
-                Ver Servicios
+                Ver mis habilidades
               </button>
               {/* Portfolio desactivado temporalmente. Descomentar para reactivarlo.
               <button
@@ -83,13 +82,13 @@ const Hero: React.FC = () => {
 
               <div className="floating-elements">
                 <div className="floating-element floating-element--1">
-                  <span className="element-text">Desarrollo Ágil</span>
+                  <span className="element-text">Código claro</span>
                 </div>
                 <div className="floating-element floating-element--2">
-                  <span className="element-text">Tecnología Moderna</span>
+                  <span className="element-text">Stack actual</span>
                 </div>
                 <div className="floating-element floating-element--3">
-                  <span className="element-text">Soporte 24/7</span>
+                  <span className="element-text">Siempre aprendiendo</span>
                 </div>
               </div>
             </div>

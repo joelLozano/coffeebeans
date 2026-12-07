@@ -207,7 +207,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({
               <button
                 className={`bookmark-btn ${isBookmarked ? "bookmarked" : ""}`}
                 onClick={() => setIsBookmarked(!isBookmarked)}
-                title="Guardar artículo"
+                title="Guardar nota"
               >
                 🔖
               </button>
@@ -216,7 +216,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({
                 <button
                   className="share-btn"
                   onClick={() => setShowShareMenu(!showShareMenu)}
-                  title="Compartir artículo"
+                  title="Compartir nota"
                 >
                   📤
                 </button>
@@ -315,7 +315,7 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({
             {/* Table of Contents - Desktop */}
             <aside className="toc-sidebar">
               <div className="toc-container">
-                <h3>Contenido del artículo</h3>
+                <h3>Contenido de la nota</h3>
                 <nav className="toc-nav">
                   {tableOfContents.map((item) => (
                     <a
@@ -351,11 +351,9 @@ const BlogPostPage: React.FC<BlogPostPageProps> = ({
                   <p className="lead-paragraph">{fullContent}</p>
 
                   <p>
-                    En el mundo del desarrollo moderno, mantenerse actualizado
-                    con las últimas tecnologías y mejores prácticas es esencial
-                    para crear aplicaciones robustas y escalables. Este artículo
-                    profundiza en conceptos clave que todo desarrollador debería
-                    conocer.
+                Cuando escribo sobre desarrollo, me interesa conectar la teoría
+                con decisiones que pueda aplicar en mis proyectos. Aquí resumo
+                los conceptos que estoy explorando.
                   </p>
                 </div>
 
@@ -407,10 +405,9 @@ const useCustomHook = () => {
                   <h2 id="implementacion">Implementación Práctica</h2>
 
                   <p>
-                    La implementación práctica requiere un equilibrio entre la
-                    teoría y la aplicación real. Veamos algunos ejemplos
-                    concretos de cómo aplicar estos conceptos en proyectos
-                    reales.
+                    La implementación práctica me ayuda a comprobar si una idea
+                    funciona fuera de la teoría. Estos son los pasos que sigo
+                    para convertir un concepto en una solución revisable.
                   </p>
 
                   <h3>Pasos de Implementación</h3>
@@ -521,9 +518,8 @@ const useCustomHook = () => {
                   <div className="next-steps">
                     <h3>Próximos Pasos</h3>
                     <p>
-                      ¿Quieres profundizar más en estos temas? Te recomendamos
-                      explorar nuestros artículos relacionados y poner en
-                      práctica estos conceptos en tus proyectos personales.
+                      ¿Quieres profundizar más? Comparto otras notas relacionadas
+                      y ejercicios que me ayudan a poner estas ideas en práctica.
                     </p>
                   </div>
                 </div>
@@ -595,7 +591,7 @@ const useCustomHook = () => {
       {relatedPosts.length > 0 && (
         <section className="related-articles">
           <div className="container">
-            <h2 className="section-title">Artículos Relacionados</h2>
+            <h2 className="section-title">Otras notas</h2>
             <div className="related-grid">
               {relatedPosts.slice(0, 3).map((relatedPost) => (
                 <article key={relatedPost.id} className="related-card">
@@ -638,15 +634,15 @@ const useCustomHook = () => {
         </section>
       )}
 
-      {/* Newsletter Signup */}
+      {/* Más notas */}
       <section className="newsletter-section">
         <div className="container">
           <div className="newsletter-card">
             <div className="newsletter-icon">📧</div>
-            <h3>¿Te gustó este artículo?</h3>
+            <h3>¿Te resultó útil esta nota?</h3>
             <p>
-              Suscríbete a nuestro newsletter y recibe contenido exclusivo sobre
-              desarrollo directamente en tu bandeja de entrada.
+              Puedes escribirme para conversar sobre el tema o compartir otra
+              idea que te gustaría que explorara.
             </p>
             <div className="newsletter-form">
               <input
@@ -655,7 +651,7 @@ const useCustomHook = () => {
                 className="newsletter-input"
               />
               <button className="newsletter-btn btn btn-primary">
-                Suscribirse
+                Escribirme
               </button>
             </div>
           </div>

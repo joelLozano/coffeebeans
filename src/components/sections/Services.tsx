@@ -70,9 +70,9 @@ const ServiceCard: React.FC<ServiceCardProps> = ({
           type="button"
           className="service-card__link"
           onClick={() => onMoreInfo(service.title)}
-          aria-label={`Cotizar ${service.title}`}
+          aria-label={`Conocer mi experiencia en ${service.title}`}
         >
-          Cotizar este servicio
+          Ver cómo lo aplico
           <span className="service-card__arrow" aria-hidden="true">
             →
           </span>
@@ -99,9 +99,9 @@ const Services: React.FC = () => {
   const services: Service[] = [
     {
       icon: "💻",
-      title: "Desarrollo Web",
+      title: "Interfaces Web",
       description:
-        "Sitios web modernos y responsivos con las últimas tecnologías y mejores prácticas.",
+        "Construyo interfaces web accesibles, responsivas y enfocadas en una buena experiencia de usuario.",
       features: [
         "React & Next.js",
         "Diseño Responsivo",
@@ -111,16 +111,16 @@ const Services: React.FC = () => {
     },
     {
       icon: "📱",
-      title: "Apps Móviles",
+      title: "Aplicaciones y prototipos",
       description:
-        "Aplicaciones nativas e híbridas para iOS y Android con experiencia excepcional.",
+        "Exploro ideas de producto y creo experiencias móviles y multiplataforma cuando el problema lo necesita.",
       features: ["React Native", "Flutter", "Diseño Nativo", "Integración API"],
     },
     {
       icon: "⚙️",
-      title: "Software Personalizado",
+      title: "Frontend con TypeScript",
       description:
-        "Soluciones de software a medida que se adaptan perfectamente a tu negocio.",
+        "Organizo aplicaciones con componentes reutilizables, tipado claro y una arquitectura que pueda crecer.",
       features: [
         "Análisis de Requerimientos",
         "Arquitectura Escalable",
@@ -130,9 +130,9 @@ const Services: React.FC = () => {
     },
     {
       icon: "🔌",
-      title: "Plugins de WordPress",
+      title: "APIs y backend",
       description:
-        "Desarrollamos plugins de WordPress a medida para ampliar y personalizar las funcionalidades de tu sitio.",
+        "Conecto interfaces con APIs y servicios backend cuidando la validación, los estados y la seguridad.",
       features: [
         "Desarrollo a Medida",
         "Integración con APIs",
@@ -142,9 +142,9 @@ const Services: React.FC = () => {
     },
     {
       icon: "🤖",
-      title: "Agentes de IA & Automatizaciones",
+      title: "Automatización e IA",
       description:
-        "Creamos agentes inteligentes y automatizaciones para optimizar procesos y escalar operaciones.",
+        "Investigo cómo integrar automatizaciones y herramientas de IA para resolver tareas repetitivas con criterio.",
       features: [
         "Agentes Conversacionales",
         "Automatización de Flujos",
@@ -155,7 +155,7 @@ const Services: React.FC = () => {
   ];
 
   return (
-    <section id="servicios" className="services section">
+    <section id="habilidades" className="services section">
       <div className="container">
         <div
           ref={headerRef}
@@ -164,12 +164,12 @@ const Services: React.FC = () => {
           }`}
         >
           <h2 className="services__title">
-            Nuestros <span className="text-orange">Servicios</span>
+            Lo que <span className="text-orange">sé hacer</span>
           </h2>
           <p className="services__subtitle">
-            Ofrecemos soluciones tecnológicas completas desde desarrollo web y
-            móvil hasta software personalizado que impulsa el crecimiento de tu
-            negocio.
+            Estas son las áreas en las que estoy construyendo experiencia y en
+            las que puedo aportar desde el primer día: desarrollo web,
+            interfaces, APIs y automatización.
           </p>
         </div>
 
@@ -185,16 +185,16 @@ const Services: React.FC = () => {
         </div>
 
         <div className="services__cta text-center">
-          <h3 className="cta__title">¿Necesitas una solución a medida?</h3>
+          <h3 className="cta__title">¿Quieres conocer mi forma de trabajar?</h3>
           <p className="cta__text">
-            Contáctanos para crear una solución tecnológica personalizada que se
-            adapte perfectamente a las necesidades de tu empresa.
+            Escríbeme para conversar sobre una oportunidad, un proyecto o una
+            colaboración en la que pueda aportar.
           </p>
           <button
             className="btn btn-primary cta-btn"
             onClick={() => navigate("/contacto")}
           >
-            Solicitar Cotización
+            Hablemos
           </button>
         </div>
       </div>

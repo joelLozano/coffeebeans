@@ -2,8 +2,7 @@ import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import HomePage from "./pages/HomePage";
 import BlogPostDetail from "./pages/BlogPostDetail";
-// Página "Nosotros" desactivada temporalmente. Descomentar para reactivar.
-// import AboutPage from "./pages/AboutPage";
+import AboutPage from "./pages/AboutPage";
 import ContactPage from "./pages/ContactPage";
 import "./styles/globals.css";
 import "./App.css";
@@ -18,8 +17,7 @@ const App: React.FC = () => {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/blog/:id" element={<BlogPostDetail />} />
-        {/* Ruta "Nosotros" desactivada temporalmente. Descomentar junto con el import para reactivar. */}
-        {/* <Route path="/nosotros" element={<AboutPage />} /> */}
+        <Route path="/sobre-mi" element={<AboutPage />} />
         <Route path="/contacto" element={<ContactPage />} />
       </Routes>
     </Router>

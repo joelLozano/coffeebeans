@@ -53,14 +53,12 @@ const Header: React.FC = () => {
   };
 
   const navigationItems = [
-    { id: "home", label: "Home", type: "scroll" },
-    { id: "servicios", label: "Servicios", type: "scroll" },
-    // Secciones desactivadas temporalmente. Descomentar para reactivarlas.
+    { id: "home", label: "Inicio", type: "scroll" },
+    { id: "habilidades", label: "Habilidades", type: "scroll" },
+    // Mis proyectos están ocultos temporalmente.
     // { id: "proyectos", label: "Proyectos", type: "scroll" },
-    // { id: "resenas", label: "Reseñas", type: "scroll" },
-    // { id: "blog", label: "Blog", type: "scroll" },
-    // { id: "tutoriales", label: "Tutoriales", type: "scroll" },
-    // { id: "/nosotros", label: "Nosotros", type: "route" },
+    // La sección de notas técnicas está oculta temporalmente.
+    { id: "/sobre-mi", label: "Sobre mí", type: "route" },
   ];
 
   return (
@@ -71,7 +69,7 @@ const Header: React.FC = () => {
           <div className="header__logo">
             <div className="logo">
               <div className="logo__icon">☕</div>
-              <span className="logo__text">Coffee Beans</span>
+              <span className="logo__text">Joel Lozano</span>
             </div>
           </div>
 
@@ -101,7 +99,7 @@ const Header: React.FC = () => {
               onClick={() => handleNavigation("/contacto")}
               className="btn btn-primary"
             >
-              Contactar
+              Hablemos
             </button>
           </div>
 
@@ -109,7 +107,7 @@ const Header: React.FC = () => {
           <button
             className={`mobile-menu-btn ${isMobileMenuOpen ? "active" : ""}`}
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            aria-label="Abrir menú"
+            aria-label="Abrir navegación"
           >
             <span></span>
             <span></span>
@@ -141,12 +139,12 @@ const Header: React.FC = () => {
             <div className="mobile-nav__header">
               <div className="logo">
                 <div className="logo__icon">☕</div>
-                <span className="logo__text">Coffee Beans</span>
+                <span className="logo__text">Joel Lozano</span>
               </div>
               <button
                 className="mobile-nav__close"
                 onClick={() => setIsMobileMenuOpen(false)}
-                aria-label="Cerrar menú"
+                aria-label="Cerrar navegación"
               >
                 ✕
               </button>
@@ -175,7 +173,7 @@ const Header: React.FC = () => {
                 onClick={() => handleNavigation("/contacto")}
                 className="btn btn-primary mobile-cta"
               >
-                Contactar
+                Hablemos
               </button>
             </div>
           </nav>

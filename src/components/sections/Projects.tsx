@@ -111,100 +111,100 @@ const Projects: React.FC = () => {
   const projects: Project[] = [
     {
       id: "1",
-      title: "E-commerce TechStore",
+      title: "Tienda online",
       category: "ecommerce",
       description:
-        "Plataforma de comercio electrónico completa con sistema de pagos integrado",
+        "Construí una tienda online con catálogo, carrito y un flujo de compra claro.",
       image: "🛍️",
       details:
-        "Desarrollo completo de tienda online con carrito de compras, sistema de pagos, gestión de inventario y panel administrativo. Incluye integración con pasarelas de pago y sistema de envíos. Resultado: incremento del 300% en ventas online.",
+        "Construí una tienda online con carrito de compras, pagos, inventario y un panel administrativo. El proyecto me permitió practicar la integración de servicios externos y el diseño de flujos de compra.",
       tech: ["React & Next.js", "Node.js API", "MongoDB", "Stripe Payments"],
-      client: "TechStore",
+      client: "Proyecto personal",
       year: "2024",
     },
     {
       id: "2",
-      title: "App Móvil HealthTracker",
+      title: "App de hábitos",
       category: "mobile",
       description:
-        "Aplicación de seguimiento de salud y fitness con inteligencia artificial",
+        "Diseñé una experiencia de seguimiento de hábitos y actividad física con recomendaciones personalizadas.",
       image: "📱",
       details:
-        "Aplicación nativa para iOS y Android con seguimiento de actividad física, nutrición y salud. Incluye IA para recomendaciones personalizadas, integración con wearables y gamificación.",
+        "Desarrollé una experiencia móvil para registrar actividad, nutrición y hábitos. También exploré recomendaciones personalizadas, integración con dispositivos y elementos de gamificación.",
       tech: [
         "React Native",
         "Firebase",
         "Machine Learning",
         "HealthKit/Google Fit",
       ],
-      client: "HealthCorp",
+      client: "Proyecto personal",
       year: "2024",
     },
     {
       id: "3",
-      title: "Portal Corporativo InnovateTech",
+      title: "Portal de equipo",
       category: "web",
       description:
-        "Portal empresarial con sistema de gestión de empleados y comunicación interna",
+        "Desarrollé un portal para organizar información, comunicación interna y tareas de un equipo.",
       image: "🏢",
       details:
-        "Desarrollo de portal corporativo completo con sistema de gestión de recursos humanos, comunicación interna, calendario de eventos y centro de documentos. Incluye dashboard analítico y módulo de reportes.",
+        "Diseñé un portal para centralizar recursos humanos, comunicación, eventos y documentos. Incluye un dashboard para consultar información de forma sencilla.",
       tech: ["Vue.js Frontend", "Laravel API", "MySQL Database", "AWS Hosting"],
-      client: "InnovateTech Solutions",
+      client: "Proyecto personal",
       year: "2023",
     },
     {
       id: "4",
-      title: "ERP InventoryPro",
+      title: "Panel de inventario",
       category: "software",
       description:
-        "Sistema ERP completo para gestión empresarial e inventarios",
+        "Modelé una herramienta para visualizar inventario, operaciones y métricas de un negocio.",
       image: "📈",
       details:
-        "Desarrollo de sistema ERP personalizado para gestión integral de empresa, incluyendo inventarios, facturación, CRM, contabilidad y reportes. Dashboard ejecutivo con analíticas en tiempo real.",
+        "Construí un sistema para practicar la gestión de inventarios, facturación, clientes y reportes. El dashboard resume la información operativa para facilitar la toma de decisiones.",
       tech: [
         "Angular Frontend",
         "Python Django",
         "PostgreSQL",
         "Docker & Redis",
       ],
-      client: "ManufacturingCorp",
+      client: "Proyecto personal",
       year: "2023",
     },
     {
       id: "5",
-      title: "Plataforma EducaOnline",
+      title: "Plataforma educativa",
       category: "web",
       description:
-        "Plataforma educativa online con streaming de video y evaluaciones",
+        "Construí una plataforma educativa con contenido, seguimiento de progreso y evaluaciones.",
       image: "🎓",
       details:
-        "Plataforma completa de e-learning con streaming de video, sistema de evaluaciones, seguimiento de progreso, certificaciones y comunidad estudiantil. Incluye app móvil companion.",
+        "Desarrollé una plataforma de aprendizaje con video, evaluaciones, progreso y certificaciones. También exploré cómo acompañar la experiencia web con una app móvil.",
       tech: [
         "React & TypeScript",
         "Video Streaming",
         "WebRTC",
         "Certificaciones SSL",
       ],
-      client: "EduTech Institute",
+      client: "Proyecto personal",
       year: "2024",
     },
     {
       id: "6",
-      title: "App de Delivery FoodExpress",
+      title: "App de entregas",
       category: "mobile",
       description:
         "Aplicación de delivery con tracking en tiempo real y pagos integrados",
       image: "🚚",
       details:
-        "App completa de delivery con geolocalización, tracking en tiempo real, sistema de calificaciones, chat en vivo, múltiples métodos de pago y panel administrativo para restaurantes.",
+        "Exploré una app de entregas con geolocalización, seguimiento, calificaciones, chat y distintos métodos de pago.",
       tech: [
         "Flutter Cross-platform",
         "Google Maps API",
         "Real-time Updates",
         "Payment Gateway",
       ],
-      client: "FoodExpress",
+      client: "Proyecto personal",
       year: "2023",
     },
   ];
@@ -224,11 +224,11 @@ const Projects: React.FC = () => {
           }`}
         >
           <h2 className="projects__title">
-            Nuestros <span className="text-orange">Proyectos</span>
+            Mis <span className="text-orange">Proyectos</span>
           </h2>
           <p className="projects__subtitle">
-            Casos de éxito que demuestran nuestro compromiso con la excelencia
-            en desarrollo de software y la innovación tecnológica.
+            Una selección de proyectos y ejercicios con los que muestro cómo
+            pienso, construyo interfaces y resuelvo problemas con tecnología.
           </p>
         </div>
 
@@ -282,7 +282,7 @@ const Projects: React.FC = () => {
                   <h3 className="modal-title">{selectedProject.title}</h3>
                   <div className="modal-meta">
                     <span className="modal-client">
-                      Cliente: {selectedProject.client}
+                      Contexto: {selectedProject.client}
                     </span>
                     <span className="modal-year">
                       Año: {selectedProject.year}
@@ -295,7 +295,7 @@ const Projects: React.FC = () => {
                 <p className="modal-description">{selectedProject.details}</p>
 
                 <div className="modal-tech">
-                  <h4>Tecnología y Servicios:</h4>
+                  <h4>Tecnologías que utilicé:</h4>
                   <div className="tech-list">
                     {selectedProject.tech.map((tech, index) => (
                       <span key={index} className="tech-item">
@@ -311,7 +311,7 @@ const Projects: React.FC = () => {
                   className="btn btn-primary"
                   onClick={() => navigate("/contacto")}
                 >
-                  Solicitar Cotización Similar
+                  Ver cómo trabajo
                 </button>
                 <button
                   className="btn btn-secondary"
@@ -326,16 +326,16 @@ const Projects: React.FC = () => {
 
         {/* CTA Section */}
         <div className="projects__cta text-center">
-          <h3 className="cta__title">¿Tienes un proyecto en mente?</h3>
+          <h3 className="cta__title">¿Quieres conocer más de mi trabajo?</h3>
           <p className="cta__text">
-            Cuéntanos tu visión y trabajemos juntos para crear algo
-            extraordinario.
+            Puedo contarte las decisiones técnicas y los aprendizajes detrás de
+            cada proyecto.
           </p>
           <button
             className="btn btn-primary cta-btn"
             onClick={() => navigate("/contacto")}
           >
-            Iniciar Proyecto
+            Hablemos
           </button>
         </div>
       </div>

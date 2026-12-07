@@ -22,68 +22,35 @@ const Reviews: React.FC = () => {
   const reviews: Review[] = [
     {
       id: "1",
-      name: "María González",
-      position: "CEO",
-      company: "E-commerce Moda Plus",
+      name: "Claridad",
+      position: "Mi primer criterio",
+      company: "Antes de escribir código",
       rating: 5,
-      text: "La transformación digital de nuestra tienda fue increíble. No solo desarrollaron una plataforma robusta, sino que implementaron funcionalidades que aumentaron significativamente nuestras ventas online. El ROI se vio reflejado en solo 3 meses.",
-      image: "👩‍💼",
-      date: "2024-03-15",
+      text: "Primero intento entender el problema, el contexto y a quién afecta. Esa claridad me ayuda a elegir una solución simple en lugar de añadir complejidad sin necesidad.",
+      image: "🔎",
+      date: "2026-01-01",
       verified: true,
     },
     {
       id: "2",
-      name: "Carlos Mendoza",
-      position: "Director de Tecnología",
-      company: "FinTech Solutions",
+      name: "Iteración",
+      position: "Mi forma de construir",
+      company: "Durante el desarrollo",
       rating: 5,
-      text: "El desarrollo de nuestra app móvil bancaria fue excepcional. Implementaron medidas de seguridad de última generación y una UX intuitiva. Los usuarios adoptaron la app rápidamente y tenemos una calificación de 4.8 estrellas en las tiendas.",
-      image: "👨‍💻",
-      date: "2024-02-28",
+      text: "Prefiero avanzar en ciclos pequeños, revisar lo que construí y ajustar pronto. Así puedo aprender rápido y mantener el trabajo visible para las personas con las que colaboro.",
+      image: "🔁",
+      date: "2026-01-01",
       verified: true,
     },
     {
       id: "3",
-      name: "Ana Ruiz",
-      position: "Gerente de Operaciones",
-      company: "Logística Integral SA",
+      name: "Comunicación",
+      position: "Mi forma de colaborar",
+      company: "Con cada equipo",
       rating: 5,
-      text: "Como empresa familiar de tercera generación, teníamos procesos muy tradicionales. El sistema ERP que desarrollaron digitó nuestras operaciones manteniendo la esencia humana del negocio. La eficiencia aumentó un 200%.",
-      image: "👩‍🍳",
-      date: "2024-01-20",
-      verified: true,
-    },
-    {
-      id: "4",
-      name: "Roberto Silva",
-      position: "Director de Marketing",
-      company: "Hotel Premium Chain",
-      rating: 5,
-      text: "La plataforma de reservas y gestión hotelera que desarrollaron ha elevado significativamente la experiencia de nuestros huéspedes. El sistema integrado de CRM y booking ha mejorado nuestras conversiones en un 180%.",
-      image: "👨‍💼",
-      date: "2023-12-10",
-      verified: true,
-    },
-    {
-      id: "5",
-      name: "Laura Jiménez",
-      position: "Coordinadora de Eventos",
-      company: "Expo Digital 2024",
-      rating: 5,
-      text: "La plataforma de eventos virtuales que desarrollaron fue espectacular. No solo tuvo una de las mayores participaciones, sino que integró funcionalidades innovadoras como networking AI y analytics en tiempo real. Definitivamente los queremos para futuros eventos.",
-      image: "👩‍🎨",
-      date: "2023-11-05",
-      verified: true,
-    },
-    {
-      id: "6",
-      name: "Diego Herrera",
-      position: "CEO",
-      company: "Marketplace Digital",
-      rating: 5,
-      text: "La plataforma de marketplace B2B que crearon se ha convertido en una de las más exitosas del sector. Los vendedores aprecian la facilidad de uso y las herramientas analíticas. Las transacciones superaron nuestras expectativas en un 300%.",
-      image: "👨‍🏭",
-      date: "2023-10-18",
+      text: "Explico mis decisiones, hago preguntas y pido retroalimentación. Para mí, una buena solución también debe ser entendible para quienes tendrán que mantenerla.",
+      image: "💬",
+      date: "2026-01-01",
       verified: true,
     },
   ];
@@ -93,13 +60,12 @@ const Reviews: React.FC = () => {
       const interval = setInterval(() => {
         setCurrentReview((prev) => (prev + 1) % reviews.length);
       }, 5000);
-
       return () => clearInterval(interval);
     }
   }, [isAutoPlay, reviews.length]);
 
-  const renderStars = (rating: number) => {
-    return [...Array(5)].map((_, index) => (
+  const renderStars = (rating: number) =>
+    [...Array(5)].map((_, index) => (
       <span
         key={index}
         className={`star ${index < rating ? "star--filled" : ""}`}
@@ -107,12 +73,11 @@ const Reviews: React.FC = () => {
         ★
       </span>
     ));
-  };
 
   const goToReview = (index: number) => {
     setCurrentReview(index);
     setIsAutoPlay(false);
-    setTimeout(() => setIsAutoPlay(true), 10000); // Resume autoplay after 10 seconds
+    setTimeout(() => setIsAutoPlay(true), 10000);
   };
 
   const nextReview = () => {
@@ -124,26 +89,24 @@ const Reviews: React.FC = () => {
   };
 
   return (
-    <section id="resenas" className="reviews section section-dark">
+    <section id="forma-de-trabajo" className="reviews section section-dark">
       <div className="container">
         <div className="reviews__header text-center">
           <h2 className="reviews__title fade-in-up">
-            Lo que dicen nuestros <span className="text-orange">Clientes</span>
+            Cómo me gusta <span className="text-orange">trabajar</span>
           </h2>
           <p className="reviews__subtitle fade-in-up">
-            La satisfacción de nuestros clientes es nuestro mayor logro. Estas
-            son algunas de las experiencias que hemos transformado mediante
-            soluciones digitales innovadoras.
+            Estos son los principios que intento aplicar cuando aprendo,
+            construyo una solución o colaboro con un equipo.
           </p>
         </div>
 
         <div className="reviews__container">
-          {/* Main Review Display */}
           <div className="review-showcase">
             <button
               className="review-nav review-nav--prev"
               onClick={prevReview}
-              aria-label="Reseña anterior"
+              aria-label="Principio anterior"
             >
               ‹
             </button>
@@ -155,14 +118,9 @@ const Reviews: React.FC = () => {
                     <span className="avatar-icon">
                       {reviews[currentReview].image}
                     </span>
-                    {reviews[currentReview].verified && (
-                      <div
-                        className="verified-badge"
-                        title="Cliente verificado"
-                      >
-                        ✓
-                      </div>
-                    )}
+                    <div className="verified-badge" title="Principio personal">
+                      ✓
+                    </div>
                   </div>
 
                   <div className="review-author">
@@ -180,36 +138,26 @@ const Reviews: React.FC = () => {
 
                 <div className="review-rating">
                   {renderStars(reviews[currentReview].rating)}
-                  <span className="rating-text">Excelente</span>
+                  <span className="rating-text">Lo practico</span>
                 </div>
 
                 <blockquote className="review-text">
-                  "{reviews[currentReview].text}"
+                  “{reviews[currentReview].text}”
                 </blockquote>
 
-                <div className="review-date">
-                  {new Date(reviews[currentReview].date).toLocaleDateString(
-                    "es-ES",
-                    {
-                      year: "numeric",
-                      month: "long",
-                      day: "numeric",
-                    }
-                  )}
-                </div>
+                <div className="review-date">Desde el inicio de mi camino</div>
               </div>
             </div>
 
             <button
               className="review-nav review-nav--next"
               onClick={nextReview}
-              aria-label="Siguiente reseña"
+              aria-label="Siguiente principio"
             >
               ›
             </button>
           </div>
 
-          {/* Review Indicators */}
           <div className="review-indicators">
             {reviews.map((_, index) => (
               <button
@@ -218,12 +166,11 @@ const Reviews: React.FC = () => {
                   index === currentReview ? "indicator--active" : ""
                 }`}
                 onClick={() => goToReview(index)}
-                aria-label={`Ver reseña ${index + 1}`}
+                aria-label={`Ver principio ${index + 1}`}
               />
             ))}
           </div>
 
-          {/* Review Thumbnails */}
           <div className="review-thumbnails">
             {reviews.map((review, index) => (
               <div
@@ -248,41 +195,36 @@ const Reviews: React.FC = () => {
           </div>
         </div>
 
-        {/* Stats Section */}
         <div className="reviews__stats">
           <div className="stat-item">
-            <div className="stat-number">4.9</div>
-            <div className="stat-label">Calificación Promedio</div>
-            <div className="stat-stars">{renderStars(5)}</div>
+            <div className="stat-number">100%</div>
+            <div className="stat-label">Compromiso con aprender</div>
           </div>
           <div className="stat-item">
-            <div className="stat-number">500+</div>
-            <div className="stat-label">Clientes Satisfechos</div>
+            <div className="stat-number">1</div>
+            <div className="stat-label">Portafolio en evolución</div>
           </div>
           <div className="stat-item">
-            <div className="stat-number">98%</div>
-            <div className="stat-label">Recomendarían</div>
+            <div className="stat-number">∞</div>
+            <div className="stat-label">Preguntas por resolver</div>
           </div>
           <div className="stat-item">
-            <div className="stat-number">150+</div>
-            <div className="stat-label">Proyectos Exitosos</div>
+            <div className="stat-number">24/7</div>
+            <div className="stat-label">Curiosidad activa</div>
           </div>
         </div>
 
-        {/* CTA Section */}
         <div className="reviews__cta text-center">
-          <h3 className="cta__title">
-            ¿Quieres ser nuestro próximo caso de éxito?
-          </h3>
+          <h3 className="cta__title">¿Quieres conocerme mejor?</h3>
           <p className="cta__text">
-            Únete a cientos de empresas que han transformado digitalmente sus
-            negocios con nuestras soluciones de software.
+            Estoy abierto a conversar sobre mi experiencia, mis proyectos y la
+            forma en que puedo aportar a tu equipo.
           </p>
           <button
             className="btn btn-primary cta-btn"
             onClick={() => navigate("/contacto")}
           >
-            Comenzar Mi Proyecto
+            Hablemos
           </button>
         </div>
       </div>

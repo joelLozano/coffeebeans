@@ -97,7 +97,7 @@ const TutorialCard: React.FC<TutorialCardProps> = ({
 
       <div className="tutorial-card__footer">
         <button className="btn btn-secondary tutorial-btn">
-          Comenzar Tutorial
+          Explorar guía
         </button>
       </div>
     </div>
@@ -152,9 +152,9 @@ const Tutorials: React.FC = () => {
       ],
       tips: [
         "Siempre usa hooks en el nivel superior del componente",
-        "Usa arrays de dependencias correctamente en useEffect",
-        "Evita mutaciones directas del estado",
-        "Considera usar el React Developer Tools para debugging",
+        "Uso arrays de dependencias correctamente en useEffect",
+        "Evito mutaciones directas del estado",
+        "Considero usar el React Developer Tools para debugging",
       ],
       steps: [
         {
@@ -169,7 +169,7 @@ const Tutorials: React.FC = () => {
           id: 2,
           title: "Entendiendo useState",
           description:
-            "Implementa el hook useState para manejar estado local en tu componente funcional.",
+            "Implemento el hook useState para manejar estado local en tu componente funcional.",
           image: "📦",
           time: 5,
         },
@@ -185,7 +185,7 @@ const Tutorials: React.FC = () => {
           id: 4,
           title: "Arrays de Dependencias",
           description:
-            "Domina el control de cuándo se ejecutan los efectos usando arrays de dependencias.",
+            "Practico el control de cuándo se ejecutan los efectos usando arrays de dependencias.",
           image: "🎯",
           time: 3,
         },
@@ -195,7 +195,7 @@ const Tutorials: React.FC = () => {
       id: "2",
       title: "Node.js API REST con Express",
       description:
-        "Construye una API REST completa con autenticación y base de datos",
+        "Construyo una API REST completa con autenticación y base de datos",
       difficulty: "advanced",
       duration: 45,
       category: "nodejs",
@@ -208,9 +208,9 @@ const Tutorials: React.FC = () => {
         "Terminal",
       ],
       tips: [
-        "Usa middleware para validaciones",
-        "Implementa manejo de errores centralizado",
-        "Considera usar TypeScript para mayor seguridad",
+        "Uso middleware para validaciones",
+        "Implemento manejo de errores centralizado",
+        "Considero usar TypeScript para mayor seguridad",
         "Documenta tu API con Swagger",
       ],
       steps: [
@@ -226,7 +226,7 @@ const Tutorials: React.FC = () => {
           id: 2,
           title: "Estructura de Carpetas",
           description:
-            "Organiza tu proyecto con una estructura escalable usando controladores, rutas y modelos.",
+            "Organizo tu proyecto con una estructura escalable usando controladores, rutas y modelos.",
           image: "📁",
           time: 8,
         },
@@ -234,7 +234,7 @@ const Tutorials: React.FC = () => {
           id: 3,
           title: "Conexión a Base de Datos",
           description:
-            "Establece la conexión con MongoDB y configura los esquemas de datos.",
+            "Establezco la conexión con MongoDB y configura los esquemas de datos.",
           image: "🗄️",
           time: 10,
         },
@@ -250,7 +250,7 @@ const Tutorials: React.FC = () => {
           id: 5,
           title: "Autenticación JWT",
           description:
-            "Implementa autenticación segura usando JSON Web Tokens para proteger tu API.",
+            "Implemento autenticación segura usando JSON Web Tokens para proteger tu API.",
           image: "🔐",
           time: 7,
         },
@@ -260,7 +260,7 @@ const Tutorials: React.FC = () => {
       id: "3",
       title: "React Native: Tu Primera App Móvil",
       description:
-        "Desarrolla una aplicación móvil completa desde cero con React Native",
+        "Desarrollo una aplicación móvil completa desde cero con React Native",
       difficulty: "beginner",
       duration: 30,
       category: "mobile",
@@ -273,17 +273,17 @@ const Tutorials: React.FC = () => {
         "Node.js",
       ],
       tips: [
-        "Usa Expo para un desarrollo más rápido al inicio",
-        "Prueba en dispositivos reales siempre que sea posible",
-        "Aprovecha las librerías de la comunidad",
-        "Considera la navegación desde el inicio",
+        "Uso Expo para un desarrollo más rápido al inicio",
+        "Pruebo en dispositivos reales siempre que sea posible",
+        "Aprovecho las librerías de la comunidad",
+        "Considero la navegación desde el inicio",
       ],
       steps: [
         {
           id: 1,
-          title: "Instalación y Setup",
+          title: "Instaloción y Setup",
           description:
-            "Instala React Native CLI y configura el entorno de desarrollo para Android e iOS.",
+            "Instalo React Native CLI y configura el entorno de desarrollo para Android e iOS.",
           image: "⚙️",
           time: 10,
         },
@@ -299,7 +299,7 @@ const Tutorials: React.FC = () => {
           id: 3,
           title: "Navegación entre Pantallas",
           description:
-            "Implementa navegación usando React Navigation para crear un flujo de pantallas.",
+            "Implemento navegación usando React Navigation para crear un flujo de pantallas.",
           image: "🧭",
           time: 7,
         },
@@ -373,11 +373,11 @@ const Tutorials: React.FC = () => {
           }`}
         >
           <h2 className="tutorials__title">
-            <span className="text-orange">Tutoriales</span> Paso a Paso
+            <span className="text-orange">Cómo aprendo</span> y practico
           </h2>
           <p className="tutorials__subtitle">
-            Aprende técnicas avanzadas de desarrollo con nuestras guías
-            detalladas y ejemplos prácticos paso a paso.
+            Registro guías y ejercicios que me ayudan a entender herramientas
+            nuevas y convertir la teoría en práctica.
           </p>
         </div>
 
@@ -486,7 +486,7 @@ const Tutorials: React.FC = () => {
 
                 <div className="tutorial-info">
                   <div className="info-section">
-                    <h4>Materiales necesarios:</h4>
+                    <h4>Lo que utilizo:</h4>
                     <ul className="materials-list">
                       {selectedTutorial.materials.map((material, index) => (
                         <li key={index} className="material-item">
@@ -497,7 +497,7 @@ const Tutorials: React.FC = () => {
                   </div>
 
                   <div className="info-section">
-                    <h4>Consejos importantes:</h4>
+                    <h4>Lo que tengo presente:</h4>
                     <ul className="tips-list">
                       {selectedTutorial.tips.map((tip, index) => (
                         <li key={index} className="tip-item">
@@ -511,10 +511,10 @@ const Tutorials: React.FC = () => {
 
               <div className="modal-footer">
                 <button className="btn btn-primary">
-                  Marcar como Completado
+                  Marcar como revisado
                 </button>
                 <button className="btn btn-secondary" onClick={closeModal}>
-                  Cerrar Tutorial
+                  Cerrar guía
                 </button>
               </div>
             </div>

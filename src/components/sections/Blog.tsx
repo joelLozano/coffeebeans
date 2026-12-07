@@ -19,17 +19,17 @@ const Blog: React.FC = () => {
       <div className="container">
         <div className="blog__header text-center">
           <h2 className="blog__title fade-in-up">
-            Blog de <span className="text-orange">Desarrollo</span>
+            Mis notas <span className="text-orange">técnicas</span>
           </h2>
           <p className="blog__subtitle fade-in-up">
-            Descubre las últimas tendencias y mejores prácticas en desarrollo de
-            software a través de nuestros artículos y guías especializadas.
+            Escribo sobre las decisiones, herramientas y aprendizajes que
+            encuentro mientras construyo productos digitales.
           </p>
         </div>
 
         {/* Featured Posts */}
         <div className="blog__featured">
-          <h3 className="featured__title">Artículos Destacados</h3>
+          <h3 className="featured__title">Lo que estoy aprendiendo</h3>
           <div className="featured__grid">
             {featuredPosts.slice(0, 3).map((post, index) => (
               <article
@@ -106,7 +106,7 @@ const Blog: React.FC = () => {
               <div className="blog-post__image">
                 <div className="post-icon">{post.image}</div>
                 {post.featured && (
-                  <div className="featured-badge">Destacado</div>
+                  <div className="featured-badge">Notas personales</div>
                 )}
               </div>
 

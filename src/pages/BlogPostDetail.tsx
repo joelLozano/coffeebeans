@@ -34,10 +34,10 @@ const BlogPostDetail: React.FC = () => {
                 marginBottom: "1rem",
               }}
             >
-              Artículo no encontrado
+              Nota no encontrada
             </h1>
             <p style={{ color: "#6b7280", marginBottom: "2rem" }}>
-              El artículo que buscas no existe o ha sido removido.
+              La nota que buscas no existe o ya no está disponible.
             </p>
             <button
               onClick={() => navigate("/")}
@@ -85,7 +85,7 @@ const BlogPostDetail: React.FC = () => {
               marginBottom: "2rem",
             }}
           >
-            ← Volver al Blog
+            ← Volver al conocimiento
           </button>
 
           <article>
@@ -194,18 +194,15 @@ const BlogPostDetail: React.FC = () => {
               </p>
 
               <p style={{ marginBottom: "1.5rem" }}>
-                En el mundo del desarrollo moderno, mantenerse actualizado con
-                las últimas tecnologías y mejores prácticas es esencial para
-                crear aplicaciones robustas y escalables. Este artículo
-                profundiza en conceptos clave que todo desarrollador debería
-                conocer.
+                Cuando escribo sobre desarrollo, intento conectar cada concepto
+                con una decisión que pueda aplicar en mis propios proyectos.
+                En esta nota comparto el punto de vista que estoy construyendo.
               </p>
 
               <p style={{ marginBottom: "1.5rem" }}>
-                A lo largo de los próximos minutos, exploraremos las
-                implementaciones más efectivas, las herramientas indispensables
-                y las estrategias que marcarán la diferencia en tu próximo
-                proyecto de desarrollo.
+                A lo largo de esta nota comparto las herramientas y estrategias
+                que me ayudan a tomar mejores decisiones en mis siguientes
+                proyectos.
               </p>
             </div>
 

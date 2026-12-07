@@ -24,41 +24,36 @@ const initialFormData: FormData = {
   message: "",
 };
 
-// Debe mantenerse alineado con los servicios de la sección "Servicios".
 const serviceOptions = [
-  "Desarrollo Web",
-  "Apps Móviles",
-  "Software Personalizado",
-  "Plugins de WordPress",
-  "Agentes de IA & Automatizaciones",
-  "Otro",
+  "Interfaces Web",
+  "Aplicaciones y prototipos",
+  "Frontend con TypeScript",
+  "APIs y backend",
+  "Automatización e IA",
+  "Otra oportunidad",
 ];
 
 const ContactPage: React.FC = () => {
   usePageMeta(PAGES.contacto);
   const [searchParams] = useSearchParams();
-  const [formData, setFormData] = useState<FormData>(initialFormData);
+  const initialService = searchParams.get("servicio");
+  const selectedService = initialService && serviceOptions.includes(initialService)
+    ? initialService
+    : initialService
+      ? "Otra oportunidad"
+      : "";
+  const [formData, setFormData] = useState<FormData>(() => ({
+    ...initialFormData,
+    service: selectedService,
+  }));
   const [errors, setErrors] = useState<Partial<Record<keyof FormData, string>>>(
     {},
   );
   const [submitted, setSubmitted] = useState(false);
 
-  // Al entrar a la página de contacto, posicionar arriba (sensación de
-  // navegar a una nueva pantalla, no heredar el scroll anterior).
   useEffect(() => {
     window.scrollTo({ top: 0 });
   }, []);
-
-  // Prellenar "Servicio de interés" si llega por query param (ej. desde el
-  // botón "Más Información" de cada servicio). Si no coincide con una opción
-  // conocida, se selecciona "Otro".
-  useEffect(() => {
-    const servicio = searchParams.get("servicio");
-    if (servicio) {
-      const match = serviceOptions.includes(servicio) ? servicio : "Otro";
-      setFormData((prev) => ({ ...prev, service: match }));
-    }
-  }, [searchParams]);
 
   const handleChange = (
     e: React.ChangeEvent<
@@ -76,17 +71,17 @@ const ContactPage: React.FC = () => {
     const newErrors: Partial<Record<keyof FormData, string>> = {};
 
     if (!formData.name.trim()) {
-      newErrors.name = "Por favor ingresa tu nombre.";
+      newErrors.name = "Escribe tu nombre.";
     }
 
     if (!formData.email.trim()) {
-      newErrors.email = "Por favor ingresa tu correo electrónico.";
+      newErrors.email = "Escribe tu correo electrónico.";
     } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) {
-      newErrors.email = "Ingresa un correo electrónico válido.";
+      newErrors.email = "Escribe un correo electrónico válido.";
     }
 
     if (!formData.message.trim()) {
-      newErrors.message = "Por favor cuéntanos sobre tu proyecto.";
+      newErrors.message = "Cuéntame qué oportunidad tienes en mente.";
     }
 
     setErrors(newErrors);
@@ -95,10 +90,9 @@ const ContactPage: React.FC = () => {
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (!validate()) {
-      return;
-    }
-    // Aquí se integraría el envío a un backend o servicio de email.
+    if (!validate()) return;
+
+    // La vista confirma la validación; el contacto directo está disponible por email.
     setSubmitted(true);
     setFormData(initialFormData);
   };
@@ -111,12 +105,11 @@ const ContactPage: React.FC = () => {
         <section className="contact-hero">
           <div className="container">
             <h1 className="contact-hero__title">
-              Hablemos de tu <span className="text-orange">proyecto</span>
+              Hablemos de una <span className="text-orange">oportunidad</span>
             </h1>
             <p className="contact-hero__subtitle">
-              Cuéntanos qué tienes en mente y te enviaremos una cotización
-              personalizada. Completa el formulario y nos pondremos en contacto
-              contigo lo antes posible.
+              Si buscas a alguien que pueda aportar en desarrollo web, frontend
+              o automatización, cuéntame sobre el puesto o la colaboración.
             </p>
           </div>
         </section>
@@ -124,12 +117,11 @@ const ContactPage: React.FC = () => {
         <section className="contact-content section">
           <div className="container">
             <div className="contact-layout">
-              {/* Info lateral */}
               <aside className="contact-info">
-                <h2 className="contact-info__title">Información de contacto</h2>
+                <h2 className="contact-info__title">Conversemos</h2>
                 <p className="contact-info__text">
-                  Estamos listos para ayudarte a llevar tu idea al siguiente
-                  nivel.
+                  Me interesa conocer el reto, el equipo y la forma en que
+                  puedo contribuir. También puedes escribirme directamente.
                 </p>
 
                 <ul className="contact-info__list">
@@ -160,26 +152,26 @@ const ContactPage: React.FC = () => {
                   <li className="contact-info__item">
                     <span className="contact-info__icon">⏱️</span>
                     <div>
-                      <span className="contact-info__label">Respuesta</span>
+                      <span className="contact-info__label">Disponibilidad</span>
                       <span className="contact-info__value">
-                        En menos de 24 horas
+                        Abierto a nuevas conversaciones
                       </span>
                     </div>
                   </li>
                 </ul>
               </aside>
 
-              {/* Formulario */}
               <div className="contact-form-wrapper">
                 {submitted ? (
                   <div className="contact-success" role="status">
                     <span className="contact-success__icon">✓</span>
                     <h2 className="contact-success__title">
-                      ¡Mensaje enviado!
+                      Gracias por tu interés
                     </h2>
                     <p className="contact-success__text">
-                      Gracias por contactarnos. Hemos recibido tu solicitud y te
-                      responderemos muy pronto.
+                      Gracias por tu interés. Para asegurar que reciba tu
+                      mensaje, escríbeme directamente a
+                      joel.lozano@coffeebeans.com.mx.
                     </p>
                     <button
                       className="btn btn-secondary"
@@ -246,7 +238,7 @@ const ContactPage: React.FC = () => {
                       </div>
 
                       <div className="form-group">
-                        <label htmlFor="company">Empresa</label>
+                        <label htmlFor="company">Empresa o equipo</label>
                         <input
                           type="text"
                           id="company"
@@ -259,7 +251,7 @@ const ContactPage: React.FC = () => {
                     </div>
 
                     <div className="form-group">
-                      <label htmlFor="service">Servicio de interés</label>
+                      <label htmlFor="service">Área de interés</label>
                       <select
                         id="service"
                         name="service"
@@ -285,7 +277,7 @@ const ContactPage: React.FC = () => {
                         value={formData.message}
                         onChange={handleChange}
                         rows={5}
-                        placeholder="Cuéntanos sobre tu proyecto y qué necesitas..."
+                        placeholder="Cuéntame sobre la oportunidad y el reto..."
                         aria-invalid={!!errors.message}
                       />
                       {errors.message && (
@@ -297,7 +289,7 @@ const ContactPage: React.FC = () => {
                       type="submit"
                       className="btn btn-primary submit-btn"
                     >
-                      Enviar solicitud
+                      Preparar mensaje
                     </button>
                   </form>
                 )}
